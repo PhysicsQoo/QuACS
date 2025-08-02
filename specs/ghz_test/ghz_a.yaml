@@ -1,0 +1,9 @@
+- name: "GHZ_Subspace"
+  description: "A set containing the |00000> and |11111> basis states."
+  type: "symbolic_ket_set"
+  iterator:
+    type: repeated_symbol
+    ymbol: i
+    qubits: 5
+  state_definition:
+    ket: "|{i}>"

@@ -1,0 +1,9 @@
+- name: "Complete_5Qubit_Basis"
+  description: "Represents the set of all 32 computational basis states for 5 qubits from |00000>, |00001>, ...,  |11111> basis states."
+  type: "symbolic_ket_set"
+  iterator:
+    type: independent_symbols
+    symbol: q
+    qubits: 5
+  state_definition:
+    ket: "[q,]"

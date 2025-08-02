@@ -1,0 +1,15 @@
+- name: "Minus_Basis_Family"
+  description: "Generates 2^19 states of the form 1/sqrt(2) * (|0i> - |1i'>), where i' = NOT(i)."
+  type: "symbolic_ket_set"
+ 
+  iterator:
+    type: repeated_symbol
+    symbol: i
+    qubits: 19
+ 
+  state_definition:
+    - amplitude: "1/sqrt(2)"
+      ket: "|0{i}>"
+
+    - amplitude: "-1/sqrt(2)"
+      ket: "|1{-1}>"
